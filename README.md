@@ -1,15 +1,18 @@
 # Pulse402 examples
 
-Two small command line examples for [Pulse402](https://pulse402.com), a crypto data API covering Polymarket and Kalshi prediction markets and Solana pump.fun activity. Both scripts only read data and print it.
+Command line examples for [Pulse402](https://pulse402.com), a crypto data API covering Polymarket and Kalshi prediction markets and Solana pump.fun activity. The Python scripts only read data and print it. The Rust example shows a local pre-buy lookup for `sol-trade-sdk`.
 
 ## Contents
 
 - `spread_scan.py`: lists matched Polymarket and Kalshi markets with the price on each venue, sorted by price gap.
 - `pump_check.py`: shows the current pump.fun market regime and gatekeeper results for token mint addresses.
+- `sol_trade_sdk_risk_gate/`: Rust example that refreshes Pulse402 pump.fun gatekeeper and deployer data in the background and implements the `sol-trade-sdk` `TradeRiskGate` as a local cache lookup. See [sol_trade_sdk_risk_gate/README.md](sol_trade_sdk_risk_gate/README.md).
 
 ## Requirements
 
-Python 3.9 or newer. No third-party packages.
+Python 3.9 or newer for the scripts. No third-party Python packages.
+
+The Rust example needs Rust 1.85 or newer. See `sol_trade_sdk_risk_gate/README.md`.
 
 ## Get a free API key
 
